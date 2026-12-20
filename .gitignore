@@ -1,0 +1,11 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Local archives and test-world files
+*.zip
+*.log
+world/

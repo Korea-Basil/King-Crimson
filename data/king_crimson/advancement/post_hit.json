@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "hurt_entity": {
+      "trigger": "minecraft:player_hurt_entity"
+    }
+  },
+  "rewards": {
+    "function": "king_crimson:internal/post_hit"
+  }
+}
